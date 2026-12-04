@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>可选课程 · 高校选课系统</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="courses-page">
+<header class="app-header">
+    <div class="header-inner">
+        <div class="brand">
+            <span class="brand-mark small" aria-hidden="true">课</span>
+            <div>
+                <h1>可选课程</h1>
+                <p>仅展示仍有剩余名额的课程</p>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="content">
+    <section class="panel">
+        <div class="panel-head">
+            <div>
+                <h2>课程列表</h2>
+                <p>课程数据来自外部数据库的实时查询</p>
+            </div>
+            <span id="courseCount" class="course-count"></span>
+        </div>
+
+        <p id="status" class="notice" role="status">正在加载课程...</p>
+
+        <div id="tablePanel" class="table-wrap" hidden>
+            <table>
+                <thead>
+                <tr>
+                    <th scope="col">课程编号</th>
+                    <th scope="col">课程名称</th>
+                    <th scope="col">教师姓名</th>
+                    <th scope="col">学分</th>
+                    <th scope="col">课程容量</th>
+                    <th scope="col">剩余名额</th>
+                </tr>
+                </thead>
+                <tbody id="courseBody"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+<script src="js/courses.js"></script>
+</body>
+</html>
