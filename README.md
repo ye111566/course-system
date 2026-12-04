@@ -283,9 +283,3 @@ Cookie: JSESSIONID=...
 - `dao.zip`：顶层目录 `dao/`。
 
 四个 ZIP 的内容与最终源码一致，不包含 `model/`、`pom.xml`、`db/`、README、`target/`、IDE 配置或数据库凭证。
-
-## 11. 运行截图
-
-![登录页](docs/screenshots/01-login.png)
-
-![可选课程](docs/screenshots/02-courses.png)
